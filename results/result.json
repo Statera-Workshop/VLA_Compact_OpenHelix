@@ -1,0 +1,17 @@
+{
+ "name": "rob4_openhelix",
+ "group": "P4_ROBOT",
+ "stage": "S-train",
+ "verdict": "pass",
+ "reason": "converged, better than the mean action",
+ "metric": "val action error, 16 steps, normalised (lower is better)",
+ "value": 0.4774,
+ "chance": 0.8008,
+ "first10_loss": 0.94102,
+ "last10_loss": 0.32732,
+ "gpu_h": 0.058,
+ "gpu": "1",
+ "seed": 777,
+ "date": "2026-12-31 10:49",
+ "notes": "OpenHelix (Cui et al. 2025): dual system, frozen large model read out by learned action prompts with an auxiliary task, low-level flow policy on the present image, high level run on older images; open loop, normalised actions; with the images of other frames 0.9613 (information); 13.4 M parameters, 20000 steps, batch 32, 41391 train windows, 320 val windows; peak VRAM 3.2 GiB; seed 777"
+}
